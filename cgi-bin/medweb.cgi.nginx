@@ -1,0 +1,4 @@
+#!/bin/sh
+export MED_VER=16
+export LD_LIBRARY_PATH=/usr/share/nginx/cgi-bin
+./medweb.${MED_VER}
