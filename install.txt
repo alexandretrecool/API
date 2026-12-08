@@ -1,0 +1,27 @@
+*linux
+-copiar os arquivos para um diretorio no linux ( como /home/sistema )
+    install.sh
+    install.tgz
+-executar o script install.sh
+    chmod +x install.sh
+    ./install.sh
+-para testar, de um navegador inserir a url:
+    http://<endereco_do_servidor/cgi-bin/test.cgi
+    deve aparece algo mostrando o status da conexão, como:
+    
+    The date is: seg set 11 08:37:34 -04 2023
+    "dataret": "2023-09-11 08:37:34"
+    "erro": 0
+    "cerro": ""
+    "version": "1.04"
+    "Conexao": "OK"
+    "Medlogin": 16,"","192.168.12.110","19C8","roo**********","KoN**********","cec"
+
+- nos aplicativos PHP, geralmente no arquivo inc/mysql.php ou inc/connect.php , setar a variavel de forma adequada, como:
+    $ccommit_web="http://<endereco_do_servidor>/cgi-bin/medweb.cgi";
+
+    
+    
+    
+
+    
